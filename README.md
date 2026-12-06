@@ -113,7 +113,7 @@
 <div align="center">    
   
 ```
-✦  games  ·  dados  ·  automação  ·  IA  ·  aprendendo sempre  ✦
+✦  games  ·  dados  ·  automação  ·  IA  ✦
 ```
 
 <br>
